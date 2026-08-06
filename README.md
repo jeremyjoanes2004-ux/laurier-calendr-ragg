@@ -32,7 +32,8 @@ The program crawls the public Laurier academic calendar, cleans the HTML, preser
 The tested environment used Python 3.11.
 
 ```bash
-git clone https://github.com/jeremyjoanes2004-ux/laurier-calendr-rag.git
+git clone git clone https://github.com/jeremyjoanes2004-ux/laurier-calendr-ragg.git
+cd laurier-calendr-ragg
 cd laurier-calendr-rag
 
 python3.11 -m venv .venv
