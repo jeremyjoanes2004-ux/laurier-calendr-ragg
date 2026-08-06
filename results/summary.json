@@ -1,0 +1,18 @@
+{
+  "bm25": {
+    "retrieval_recall_at_5": 0.7,
+    "retrieval_mrr_at_5": 0.633,
+    "generation_accuracy": 0.5,
+    "citation_presence": 0.0,
+    "citation_support": 0.0,
+    "unanswerable_abstention_accuracy": 0.0
+  },
+  "dense": {
+    "retrieval_recall_at_5": 0.8,
+    "retrieval_mrr_at_5": 0.573,
+    "generation_accuracy": 0.333,
+    "citation_presence": 0.0,
+    "citation_support": 0.0,
+    "unanswerable_abstention_accuracy": 0.0
+  }
+}
